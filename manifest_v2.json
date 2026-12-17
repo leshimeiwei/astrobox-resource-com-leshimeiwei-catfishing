@@ -25,10 +25,14 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.1",
-      "file_name": "downloads/CatFishing-1.0.1-REDMI-Watch5-6.rpk",
-      "versionCode": 101,
+      "version": "1.0.2",
+      "file_name": "downloads/CatFishing-1.0.2-REDMI-Watch5-6.rpk",
+      "versionCode": 102,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "桌面和资源列表换回游戏原型里的黑猫角色图标。"
+        },
         {
           "version": "1.0.1",
           "content": "适配两种方形屏幕。按机型排布钓鱼条、菜单和触摸范围；手环使用按原生分辨率缩放的动画和钓场素材。"
@@ -36,10 +40,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.0.1",
-      "file_name": "downloads/CatFishing-1.0.1-REDMI-Watch5-6.rpk",
-      "versionCode": 101,
+      "version": "1.0.2",
+      "file_name": "downloads/CatFishing-1.0.2-REDMI-Watch5-6.rpk",
+      "versionCode": 102,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "桌面和资源列表换回游戏原型里的黑猫角色图标。"
+        },
         {
           "version": "1.0.1",
           "content": "适配两种方形屏幕。按机型排布钓鱼条、菜单和触摸范围；手环使用按原生分辨率缩放的动画和钓场素材。"
@@ -47,10 +55,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.1",
-      "file_name": "downloads/CatFishing-1.0.1-Band9Pro-10Pro.rpk",
-      "versionCode": 101,
+      "version": "1.0.2",
+      "file_name": "downloads/CatFishing-1.0.2-Band9Pro-10Pro.rpk",
+      "versionCode": 102,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "桌面和资源列表换回游戏原型里的黑猫角色图标。"
+        },
         {
           "version": "1.0.1",
           "content": "适配两种方形屏幕。按机型排布钓鱼条、菜单和触摸范围；手环使用按原生分辨率缩放的动画和钓场素材。"
@@ -58,10 +70,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.1",
-      "file_name": "downloads/CatFishing-1.0.1-Band9Pro-10Pro.rpk",
-      "versionCode": 101,
+      "version": "1.0.2",
+      "file_name": "downloads/CatFishing-1.0.2-Band9Pro-10Pro.rpk",
+      "versionCode": 102,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "桌面和资源列表换回游戏原型里的黑猫角色图标。"
+        },
         {
           "version": "1.0.1",
           "content": "适配两种方形屏幕。按机型排布钓鱼条、菜单和触摸范围；手环使用按原生分辨率缩放的动画和钓场素材。"
