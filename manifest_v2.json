@@ -1,0 +1,73 @@
+{
+  "item": {
+    "id": "com.leshimeiwei.catfishing",
+    "restype": "quick_app",
+    "name": "小猫钓鱼",
+    "description": "点按或按住屏幕让浮条上升，松手下沉。让鱼留在浮条里，蓄满进度就能收竿。鱼越值钱，挣扎越厉害。\n\n从海滩、湖泊到云岛、冰川和宇宙，五处钓场共有 133 个图鉴条目。鱼获可以出售，游戏金币可用来买鱼饵、升级钓具、使用药水，以及购买小猫装扮。图鉴会记录钓到过的品级。\n\n适用于国行 REDMI Watch 5、REDMI Watch 6、小米手环 9 Pro 和小米手环 10 Pro。全程离线、无音频、无广告和内购，完整内容免费开放，进度保存在手表本地。",
+    "preview": [
+      "media/preview/01_fishing.jpg",
+      "media/preview/02_journal.jpg",
+      "media/preview/03_fishing_spots.jpg",
+      "media/preview/04_shop.jpg",
+      "media/preview/05_catch.jpg",
+      "media/preview/06_screens.jpg",
+      "media/preview/07_rights.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.1",
+      "file_name": "downloads/CatFishing-1.0.1-REDMI-Watch5-6.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "适配两种方形屏幕。按机型排布钓鱼条、菜单和触摸范围；手环使用按原生分辨率缩放的动画和钓场素材。"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.1",
+      "file_name": "downloads/CatFishing-1.0.1-REDMI-Watch5-6.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "适配两种方形屏幕。按机型排布钓鱼条、菜单和触摸范围；手环使用按原生分辨率缩放的动画和钓场素材。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.1",
+      "file_name": "downloads/CatFishing-1.0.1-Band9Pro-10Pro.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "适配两种方形屏幕。按机型排布钓鱼条、菜单和触摸范围；手环使用按原生分辨率缩放的动画和钓场素材。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.1",
+      "file_name": "downloads/CatFishing-1.0.1-Band9Pro-10Pro.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "适配两种方形屏幕。按机型排布钓鱼条、菜单和触摸范围；手环使用按原生分辨率缩放的动画和钓场素材。"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
